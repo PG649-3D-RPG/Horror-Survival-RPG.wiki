@@ -1,11 +1,17 @@
 # Protokoll Jour Fixe
 
 ## Treffen 05.05.2022
+<details>
+<summary> Protokoll </summary>
 
 [05_05_2022_Dokumentation_PG649.odt](https://github.com/Thomas-cr/PG649-3D-RPG/files/8638488/05_05_2022_Dokumentation_PG649.odt)
 
+</details>
+
 
 ## Treffen 12.05.2022
+<details>
+<summary> Protokoll </summary>
 
 ### Anwesenheit:
 #### Creature Generator
@@ -58,3 +64,5 @@
 
 ## Nächstes Jour Fixe am 19.5.2022:
 * Gemeinsam eine Timeline erstellen
+
+</details>
