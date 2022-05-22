@@ -74,7 +74,7 @@
 
 ### Anwesenheit:
 #### Creature Generator
-* - [ ] Jona
+* - [x] Jona
 * - [x] Kay
 * - [x] Leonard
 * - [x] Markus
