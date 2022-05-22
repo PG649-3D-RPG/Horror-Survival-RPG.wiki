@@ -66,3 +66,63 @@
 * Gemeinsam eine Timeline erstellen
 
 </details>
+
+
+## Treffen 19.05.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [ ] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
+#### Creature Animator
+* - [ ] Carsten (krank)
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+
+### Organisatorisches
+
+* Jour Fixe nur noch online
+    * Gleicher Termin
+* Unity Version: 2021.3.3f1 (LTS)
+* GitHub Branches löschen sobald Pull-Request abgeschlossen
+
+### Besprechung von den letzten Themen
+#### Creature Generator Gruppe:
+
+* Aktuelle Aufgaben in GitHub als Issues dokumentiert
+
+#### Creature Animation Gruppe:
+* Keine "Reusable Skills" (nach dem Paper)
+    * Aber: Low-level skills, z.B. laufen, springen, fliegen, angreifen...
+* Wie soll das Spiel aussehen?
+    * Perspektive: Ausprobieren und besten Ansatz wählen
+* Wunsch an Generation:
+    * Einschränkungen für Joints mitliefern
+    * Typen von Joints z.B. als Tags mitliefern
+
+
+## Aufgaben
+#### Bis zum nächsten Treffen:
+##### Creature Animation:
+
+* Beispiel-Environments für low-level skills erstellen
+
+##### Creature Generator:
+
+* Wunsch von Animation:
+    * Protoyp-Skelett bis nächste Woche
+* Aktuelle Issues in GitHub bis zum nächsten Treffen erledigen
+
+### Nächstes Jour Fixe am 02.06.2022
+
+</details>
