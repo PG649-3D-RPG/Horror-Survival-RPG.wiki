@@ -126,3 +126,8 @@
 ### Nächstes Jour Fixe am 02.06.2022
 
 </details>
+
+
+## Treffen 26.05.2022
+
+Feiertag
