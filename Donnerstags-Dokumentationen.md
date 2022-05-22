@@ -130,4 +130,4 @@
 
 ## Treffen 26.05.2022
 
-Feiertag
+Feiertag, daher ausgefallen
