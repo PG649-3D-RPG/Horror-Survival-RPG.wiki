@@ -131,3 +131,58 @@
 ## Treffen 26.05.2022
 
 Feiertag, daher ausgefallen
+
+## Treffen 02.06.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+### Organisatorisches
+* Dynamisch API-Teams zum Ausarbeiten von APIs erstellen
+* Skeletton-API Team: Markus & Jan
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### Creature Generation
+* Skelett-Änderungen (Issue #19)
+    * 1 Segment für Wirbelsäule
+    * Bennenung der Knochen wie im Walker, zusammenhängende Knochen erkennbar
+        * Vielleicht Index-Schema für Körperteile (i, j), i = welcher Arm, j = welches Glied
+    * Fixierten Rigidbody entfernen
+    * Oberster Joint nicht fixieren, oder entfernen
+    * Füße generieren, auf Capsule-Colliders zu laufen ist schwierig
+    * Informationen zu GroundContact, Waffenhänden, etc.
+    * Gelenke einschränken
+    * Rigidbody Massen berechnen
+        * Volumen * Dicht von Fleisch
+    * Details per API-Team
+    
+### Langfristig
+#### Creature Animation
+* Wie ist das Training auf andere Skelette generalisierbar?
+    * Idee von Marco im creature-animation chat
+*  KI-Struktur
+    * Hierarchisch
+    * State Machine plus lineare Interpolation
+    * KIs für einzelne Skills  übergeordnete KI für Koordination
+
+## Spielidee
+* Boss-Rush Spiel
+    * Weniger Kreaturen zu generieren -> mehr Zeit für generierung von Kreaturen
+
+</details>
