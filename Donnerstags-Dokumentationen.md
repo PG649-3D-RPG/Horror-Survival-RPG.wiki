@@ -209,24 +209,59 @@ Feiertag, daher ausgefallen
 * - [x] Nils
 
 ### Organisatorisches
-* Platzhalter-Stichpunkt
+
+#### Bereitstellen der Komponenten
+* Komponenten als UnityPackage
+* Auslagern aus Assets und in einen eigenen Ordner bewegen
+* Importieren mit dem Package Manager über git url
+
 
 ### Besprechung von den letzten Themen
-#### Platzhalter-Überschrift
-* Platzhalter-Stichpunkt
+#### Creature Generation
+##### Neues Skelett
+* deutlich besser
+* Orientation Cube vor den Füßen -> sollte wie beim Walker in dem Skelett sien
+* mit den Skeletten wird jetzt gearbeitet -> weiteres Feedback, wenn damit gearbeitet wurde
 
+#### Creature Animation 
 
-## Neue Fragen 
-### Intern
-* Platzhalter-Stichpunkt
-### Extern - Besprechung mit anderer Gruppe
-* Platzhalter-Stichpunkt
+##### Generalisierbarkeit
+* noch nicht betrachtet
+##### Verbinden von Skills
+* Ausführen der Netzwerke funktioniert nicht richtig, vermutlich wegen dem Timing der Update Schritte (FixedUpdate vs AcademyUpdate) -> muss nochmal mit Marco besprochen werden
+* Ansprechen mehrer Netzwerke an sich kein Problem
+* Interpolierung sollte möglich sein, aber noch nicht getestet
+ 
+##### Diskrete Aktionen
+* mit 21 und 2001 pro Branch getestet-> keine guten Ergebnisse
+* Als nächstes: Mit weniger Aktionen (5) versuchen, andere Hyperparameter
+
+## Fragen 
+### Parametrisierbarkeit der Skelette: 
+* Wird dran gearbeitet, im Moment zwei Beine
+* Mehr Beine etc sollten auch möglich sein mit passenden Strings im L-System
+
+### Vorgehen zum Automatic Rigging:
+* 2 Ansätze werden betrachtet. Sind im Wiki des Creature Generation Wikis zu finden
+
+### Verwendung des Unity Skeletts
+* CG muss sie nicht verwenden, wird es von CA benötig?
+* Noch wurden keine Vorteile davon gefunden
+* Also nicht verwenden
 
 ## Aufgaben bis nächste Woche
 ### Kurzfristig
 #### (Bis nächste Woche | 2 Wochen | 1 Monat)
-* Platzhalter-Stichpunkt
-### Langfristig
-* Platzhalter-Stichpunkt
+#### Creature Animation
+* Einarbeitung in neroRL + Updaten
+* Einfügen eines generierten Skeletts in die MovementUmgebung
+* Ziel: Bis Ende des Monats sollten die eigenen Skelette über neroRL im Laufen trainierbar sein
 
+#### Creature Generation
+* L-System überarbeiten / Bugs fixen
+* Einen alternativer Ansatz zum L-System finden
+* Verknüpfen von Skeletten und Mesh
+### Langfristig
+#### Creature Animation
+* Wenn movement funktioniert, dann die anderen Aktionen (Schlagen) auch anpassen
 </details>
