@@ -188,7 +188,7 @@ Feiertag, daher ausgefallen
 </details>
 
 
-## Treffen 11.05.2022
+## Treffen 09.06.2022
 <details>
 <summary> Protokoll </summary>
 
