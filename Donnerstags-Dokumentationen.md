@@ -194,7 +194,7 @@ Feiertag, daher ausgefallen
 
 ### Anwesenheit:
 #### Creature Generator
-* - [ ] Jona
+* - [x] Jona
 * - [ ] Kay
 * - [ ] Leonard
 * - [ ] Markus
