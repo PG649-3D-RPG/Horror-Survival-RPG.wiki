@@ -186,3 +186,47 @@ Feiertag, daher ausgefallen
     * Weniger Kreaturen zu generieren -> mehr Zeit für generierung von Kreaturen
 
 </details>
+
+
+## Treffen 11.05.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [ ] Jona
+* - [ ] Kay
+* - [ ] Leonard
+* - [ ] Markus
+* - [ ] Mathieu
+* - [ ] Thomas
+* - [ ] Tom
+#### Creature Animator
+* - [ ] Carsten
+* - [ ] Jan
+* - [ ] Jannik
+* - [ ] Niklas
+* - [ ] Nils
+
+### Organisatorisches
+* Platzhalter-Stichpunkt
+
+### Besprechung von den letzten Themen
+#### Platzhalter-Überschrift
+* Platzhalter-Stichpunkt
+
+
+## Neue Fragen 
+### Intern
+* Platzhalter-Stichpunkt
+### Extern - Besprechung mit anderer Gruppe
+* Platzhalter-Stichpunkt
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* Platzhalter-Stichpunkt
+### Langfristig
+* Platzhalter-Stichpunkt
+
+</details>
