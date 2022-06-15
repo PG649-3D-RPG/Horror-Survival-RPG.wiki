@@ -1,5 +1,3 @@
-# Einheitliche Unity Packages
-
 ## Tutorial
 
 * [Eingebettetes Paket erstellen](https://docs.unity3d.com/Manual/CustomPackages.html)
