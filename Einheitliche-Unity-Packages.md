@@ -1,6 +1,6 @@
 ## Tutorial
 
-* [Eingebettetes Paket erstellen](https://docs.unity3d.com/Manual/CustomPackages.html)
+* [Eingebettetes Paket erstellen](https://docs.unity3d.com/Manual/CustomPackages.html) ([Tutorial Video](https://www.youtube.com/watch?v=mgsLb3TKljk))
     * Ordner in `ProjectRoot/Packages` erstellen
         * Sollte selben Namen wie Package selbst haben
     * Unterordner nach [Package Layout Convention](https://docs.unity3d.com/Manual/cus-layout.html) erstellen
