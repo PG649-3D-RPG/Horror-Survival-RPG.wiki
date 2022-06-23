@@ -265,3 +265,75 @@ Feiertag, daher ausgefallen
 #### Creature Animation
 * Wenn movement funktioniert, dann die anderen Aktionen (Schlagen) auch anpassen
 </details>
+
+## Treffen 23.06.2022
+<details>
+<summary> Protokoll </summary>
+
+## Treffen 23.06.2022
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [ ] Jannik Abgemeldet
+* - [x] Niklas
+* - [x] Nils
+
+### Organisatorisches
+* Gibt neue Protokollvorlage
+
+### Besprechung von den letzten Themen
+#### CA
+##### Laufen
+* Am lauftraining wird gearbeitet.
+* Funktioniert bisher noch nicht
+    * Wahrscheinlich explodieren die Creaturen
+##### NeroRL
+* NeroRL soll MLAgent ablösen
+* Kann noch kein kontinuierliche Umwelten
+
+#### CG
+* Offene Frage: Wie sollen Collider erstellt werden. 2 Optionen
+    * Ein/Mehrere großer Collider für die Figur
+        * Capsule Collider
+    * Collider per Joint 
+        * Andere Collider Möglich
+##### Zu der Skelletgenerierung
+* Fortschritte bei den Skelleten
+* Code muss leicht überarbeitet werden
+* Überlegungen für X-Beiner stehen an
+
+##### Neues Mesh
+* Code wird übersetzt
+* Nächste Woche gibt es mehr
+
+## Neue Fragen 
+### Intern
+* 
+### Extern - Besprechung mit anderer Gruppe
+* 
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* Animator
+    * NeroRL
+    * Laufen lernen
+* Creature Generator:
+    * L-System bug fixes
+    * eigentlich alle Sachen von letzte Woche...
+    * Skelett ohne obersten Knoten an Animator Gruppe schicken
+    * Alternativen Ansatz der Skelett-Generierung (Jona) um Editor-Configurator ergänzen
+### Langfristig
+* Augen/Details
+
+</details>
