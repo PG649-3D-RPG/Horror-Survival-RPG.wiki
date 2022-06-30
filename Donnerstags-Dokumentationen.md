@@ -337,3 +337,75 @@ Feiertag, daher ausgefallen
 * Augen/Details
 
 </details>
+
+
+## Treffen 30.06.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+### Organisatorisches
+* Lehrevaluation
+* Bericht-Abgabe:
+    * Einleitung
+    * Grundlagenteil
+    * Vergleichbare-Arbeiten/Literatur
+    * Vorläufige Ergebnisse
+    * Arbeitspakete als Unterkapitel als Gruppe verfassen (?): Margingcubes, Metaballs, Trainingsalgorithmus, etc.
+
+### Besprechung von den letzten Themen
+
+* Raycast-Detail-Methode von Markus
+
+#### CA
+* Anforderungen an die CG Gruppe:
+    * Explodierende Creatures:
+        * Das Lernen funktioniert
+        * Joint-Limitations: nicht eingestellt gewesen -> Unity: Visualisierungstool
+            * Blaue Achse ausstellen
+        * Fokussieren dieses Problem zu lösen!
+        * Analogie: CA-Aktuelle Version in Branch ML-Sripts
+    * Z Drive: Rotation Drive Mode: Slerp
+    * Kopf als erstes Element an welchem alles andere hängt
+    * Orientation Cube direkt unter HumanCreature
+* NeroRL soll MLAgent ablösen
+    * Kann noch kein kontinuierliche Umwelten
+    * Bugfixing
+
+
+#### CG
+* Alternativer Generation Ansatz
+    * Joint Limiting
+* Collider-Diskussion
+    * Capsule Collider fürs erste
+    * Langfristig: ans Mesh anpassen
+* Bone Heat Method:
+    * Fehlermeldungen
+    * Methode für Prüfung ob von Vertex den Bone erkennen kann
+    * Effiziente Matrixsolver-Methode finden
+    * Schnittstellen
+
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* Entscheidung welche Variante CG Gruppe wählen möchte:
+    * Viele random Creatures (proceduraly generated)
+    * Wenige feste Templates
+
+</details>
