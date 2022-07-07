@@ -409,3 +409,69 @@ Feiertag, daher ausgefallen
     * Wenige feste Templates
 
 </details>
+
+## Treffen 07.07.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+### Organisatorisches
+* Tagesordnung besprochen
+* Status Quo besprochen
+* Google Kalender für Uni-Termine
+
+### Besprechung von den letzten Themen
+* Entscheidung: Kreaturen werden generisch erzeugt, mit joints
+
+#### CA
+* HumanCreature Liste:
+    * Walker fällt gerade nach hinten, CG Skeleton bricht in sich zusammen
+    * Segment an den Beinen darf nicht kippen
+    * Hüfte: joints fixed (starr)
+    * Mehrere Elemente für den Oberkörper, so 2-3, dickere Oberteile, bzw. dicke und dünne Oberteile ausprobieren
+        * Joints dazwischen, mit Limits wie bei Menschen, am Walker orientieren
+        * ein paar Kombinationen ausprobieren
+    * Angular Limits der joints sind richtig, sind nur verdreht, das Tool zeigt nur die Richtung
+    * Rigidbodies drag geben (0.05)
+    * Anmerken, wenn die joints bei anderen Kreaturen
+    * Klassen von Kreaturen mit gleichen Joint Orientierungen
+    * Orientation cube in die Mitte der Kreatur, ob die Rotation passt nächste Woche klären
+    * Schatten ausstellen
+* Terraingenerator mit Obstacles (Wände) von der CA Gruppe, wenn jemand damit anfängt, Nils fragen
+* NeroRL besprochen
+    * Optimierungen vornehmen für Geschwindigkeit, mehrere Umgebungen
+    * Anleitung in Wiki-Artikel schreiben, dann anfangen mit NeroRL zu trainieren
+
+#### CG
+* Capsule-Collider momentan, angepasste Collider später (keine Priorität)
+* Bone Heat Methode fast fertig
+    * Matrix Solver fehlt noch
+    * Bone Visibility Methode finden
+* Vierbeiner:
+    * Notwendigkeit für Füße? Beides ausprobieren
+        * ML-Agents Vierbeiner hat Kugeln als Füße
+        * Trotzdem erstmal ohne Füße versuchen
+
+
+## Aufgaben bis nächste Woche
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* Uni-Termine in den Google Kalender eintragen
+* Vierbeiner Creature an die CA Gruppe
+* Mehrere Variationen der HumanCreature erstellen, an CA schicken
+
+</details>
