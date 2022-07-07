@@ -456,6 +456,7 @@ Feiertag, daher ausgefallen
 * NeroRL besprochen
     * Optimierungen vornehmen für Geschwindigkeit, mehrere Umgebungen
     * Anleitung in Wiki-Artikel schreiben, dann anfangen mit NeroRL zu trainieren
+    * Nun kontinuierlich möglich
 
 #### CG
 * Capsule-Collider momentan, angepasste Collider später (keine Priorität)
