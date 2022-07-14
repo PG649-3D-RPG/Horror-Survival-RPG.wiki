@@ -506,7 +506,7 @@ Feiertag, daher ausgefallen
     * Keine Mustervorgabe
     * Einzel Dokumente werden später zusammengefügt
 * Frequenz der Jour Fix in der Vorlesungsfreienzeit
-    * Alle 2 Wochen -> Nächster Jour-Fixe am 28.6.2022!
+    * Alle 2 Wochen -> Nächster Jour-Fixe am 28.7.2022!
     * Man darf unentschuldig fehlen
 * Effizientere Meetings
     * Nur Ergebnisse der Gruppen sollen gezeigt werden
