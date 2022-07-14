@@ -476,3 +476,69 @@ Feiertag, daher ausgefallen
 * Mehrere Variationen der HumanCreature erstellen, an CA schicken
 
 </details>
+
+## Treffen 14.07.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+### Organisatorisches
+* Status-Quo Dokument wurde von der Projektleitung ergänzt
+* Einträge in Google Kalendar
+* Zwischen/Endbericht Orga:
+    * Inhaltsangabe wird vorher festgelegt
+    * Einzelne Gruppen schreiben ihre Kapitel
+    * Keine Mustervorgabe
+    * Einzel Dokumente werden später zusammengefügt
+* Frequenz der Jour Fix in der Vorlesungsfreienzeit
+    * Alle 2 Wochen -> Nächster Jour-Fixe am 28.6.2022!
+    * Man darf unentschuldig fehlen
+* Effizientere Meetings
+    * Nur Ergebnisse der Gruppen sollen gezeigt werden
+    * Keine Diskussion über Details/Implementierung
+    * Diskussionen nur über was die gesamte Gruppe betrifft 
+
+### Besprechung von den letzten Themen
+#### <span style="color:blue"> 3.1 Human-Creature & Animation (Experimenting) </span>
+* Neue Prefabs
+* Experiment Creature von CA kann stehen
+* Gibt es Creatures von anderen Projektgruppen?
+* Treffen der Verantwortlichen (CA & CG), um neue Creatures auszuarbeiten
+* NavMeshes können zur Laufzeit generiert werden und damit können Paths berechnet werden
+
+#### <span style="color:blue"> 3.2 Terraingenerierung </span>
+* Es wurde ein wenig ausprobiert, aber keine "Handfeste" Ergebnisse
+
+#### <span style="color:blue"> 3.3 NeroRL  </span>
+* Weiter an Optimierung gearbeitet
+* Keine nennenwerten Ergebnisse
+
+#### <span style="color:blue"> 3.4 Bone Heat Method </span>
+* Effizientere Berchnung der Bone Visibility, noch kleinere Bugs vorhanden
+* An Matrix Solver wird noch gearbeitet
+
+#### <span style="color:blue"> 3.5 Vierbeiner </span>
+* kleinere Bugs bei der Generierung müssen noch behoben werden
+* Bald steht ein Vierbeiner Prefab zu Verfügbar
+
+
+## Neue Fragen 
+### Extern - Besprechung mit anderer Gruppe
+* Treffen der Verantwortlichen (CA & CG) am 19.7.22 um 14 Uhr, um neue Creatures auszuarbeiten
+
+</details>
