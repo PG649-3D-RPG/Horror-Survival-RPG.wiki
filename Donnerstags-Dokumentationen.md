@@ -610,4 +610,4 @@ Feiertag, daher ausgefallen
 * Ist im Prinzip fertig, aber fliegt manchmal noch auseinander
     * Ausgangszustand? -> Kann aktuell schon im Ausgangszustand 'richtig' stehen
 
-</details?
+</details>
