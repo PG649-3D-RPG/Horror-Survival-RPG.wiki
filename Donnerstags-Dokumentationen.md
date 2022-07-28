@@ -542,3 +542,70 @@ Feiertag, daher ausgefallen
 * Treffen der Verantwortlichen (CA & CG) am 19.7.22 um 14 Uhr, um neue Creatures auszuarbeiten
 
 </details>
+
+<details>
+
+<summary>Treffen 28.07.2022</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [ ] Kay
+* - [ ] Leonard
+* - [x] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+* - [ ] Tom
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+### Organisatorisches
+#### Status Quo
+* wird Anfang des Monats aktualisiert
+
+#### Google Kalender
+* fertig, alle sind eingetragen
+
+#### Zwischenbericht
+* Einzelne (private) Compile .tex Dateien, die das Kapitel an dem man arbeitet mit \include / \input beinhalten; eine main.tex die die einzelnen Kapitel zusammenfügt
+* Ordnerstruktur für Kapitel 
+* (siehe Branch 'Nils')
+* einheitliche .bib Datei
+
+### Besprechung von den letzten Themen
+#### Human-Creature & Animation (Experimenting)
+* Nachricht von (ehemaligem) Unity Mitarbeiter -> bei Unity weiß keiner im Team mehr, wie der Walker funktioniert, zusätzlicher Kontakt in Nachricht verlinkt (brandonh@unity3d.com)
+    * Anfrage fertig machen (Creature Generator)
+* Oberster Torso-Knochen ist am Kopf und nicht an den Schultern
+* Doppelter Collider muss noch aus Mesh raus
+* Beine seitlich beweglich machen
+* Neue Stichpunktliste mit Verbesserungsvorschlägen: https://md.fachschaften.org/ezaVSBjUQgmHB-VyYjJG-g#
+    * Explodieren bei continuous dynamic & continuous speculative
+    * Figur muss deutlich stabiler werden -> Vierbeiner für implizite Stabilität?
+        * überlappende Ragdoll parts? (weiteres im anderen md)
+    * schlechtere Physik Berechnung oder schnellere Physik Berechnung (höhere Rate) funktionieren
+* Aktuelle L System Kreaturen
+    * explodieren im Moment scheinbar nicht
+    * fallen mit schnellerer Physik etwas anders (springt leicht hoch bei Aufkommen auf dem Boden)
+    * Code bald soweit, dass Creature Animator neue Creatures direkt selbst generieren können
+
+#### Terraingenerierung
+* es gibt einen eigenen Textkanal
+* Sonst ist nichts passiert
+
+#### NeroRL
+* Weiteres Debugging, NaN noch nicht gelöst
+* Neuer Textkanal wird erstellt
+
+#### Bone Heat Method
+* Nur Matrix Solver fehlt noch
+
+#### Vierbeiner
+* Ist im Prinzip fertig, aber fliegt manchmal noch auseinander
+    * Ausgangszustand? -> Kann aktuell schon im Ausgangszustand 'richtig' stehen
+
+</details?
