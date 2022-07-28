@@ -543,9 +543,11 @@ Feiertag, daher ausgefallen
 
 </details>
 
+
+## Treffen 28.07.2022
 <details>
 
-<summary>Treffen 28.07.2022</summary>
+<summary>Protokoll</summary>
 
 ### Anwesenheit:
 #### Creature Generator
