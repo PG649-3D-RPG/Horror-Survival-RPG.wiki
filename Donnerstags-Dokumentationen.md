@@ -546,7 +546,6 @@ Feiertag, daher ausgefallen
 
 ## Treffen 28.07.2022
 <details>
-
 <summary>Protokoll</summary>
 
 ### Anwesenheit:
@@ -610,4 +609,72 @@ Feiertag, daher ausgefallen
 * Ist im Prinzip fertig, aber fliegt manchmal noch auseinander
     * Ausgangszustand? -> Kann aktuell schon im Ausgangszustand 'richtig' stehen
 
+</details>
+
+
+## Treffen 11.08.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+* - [x] Tom
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [ ] Jannik
+* - [ ] Niklas
+* - [x] Nils
+
+### Organisatorisches
+#### Status Quo
+* Ergänzungen zum Diagram hinzugefügt
+
+#### Zwischenbericht
+* Falls jemand Zeit hat, schonmal anfangen
+
+#### World Generation
+* Alte L-System Gruppe ist nun für die World Generation zuständig
+
+#### Misc
+* Neue Labels für GitHub Issues für Priorities (low, medium, high, critical)
+* Release Repo für das "fertige" Spiel?
+
+### Besprechung von den letzten Themen
+#### Human-Creature & Animation (Experimenting)
+* Zweibeiner läuft (danke Markus)
+    * Reward-Funktion hat noch Probleme, sollte aber gut zu beheben sein
+    * Zwischen 2x bis 3x Gewicht für Creature scheint gut zu sein
+        * Eventuell Density für einzelne Bodyparts zufällig generieren?
+    * Größe der Creature muss auch noch angepasst werden (momentan zu groß)
+* Können Zweibeiner selber generieren
+    * Generalisierung sollte jetzt möglich sein
+* Package verhindert derzeit das Erstellen von Builds
+    * Also kein Training auf LiDo bis behoben
+
+#### World Generation
+* Alte L-System Gruppe ist nun für die World Generation zuständig
+    * Treffen mit Nils soon
+* Ziel des "World Generation"-Package
+    * Stellt "Bausteine" zum Generieren der Welt zur verfügung
+
+#### NeroRL
+* Urlaub
+
+#### Bone Heat Method
+* Workaround von Leonard
+    * Noch nicht sicher, ob es gut funktioniert, hat aber auch keine Priorität
+
+#### Vierbeiner
+* Vierbeiner können in neuer Version generiert werden
+    * Funktionieren eventuell aber noch nicht richtig
+* Auswahl zwischen Kugeln oder Füße oder keine Füße
+    * Wird von den Creature Animatorn getestet
+    * Erstmal aber ohne Füße
 </details>
