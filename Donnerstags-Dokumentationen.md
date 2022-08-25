@@ -678,3 +678,53 @@ Feiertag, daher ausgefallen
     * Wird von den Creature Animatorn getestet
     * Erstmal aber ohne Füße
 </details>
+
+## Treffen 25.08.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [ ] Jona
+* - [ ] Leonard
+* - [x] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+#### World Generator
+* - [x] Kay
+* - [x] Tom
+
+
+### Organisatorisches
+
+### Besprechung von den letzten Themen
+#### Zwischenbericht
+* Struktur: Erst Grundlagen und dann verwandte Arbeiten?
+
+#### World Generation
+* Arbeiten an Dungeons mittels Space Partitioning
+* Terrain-Generation mittels Perlin Noise inkl. Bergen und Obstacles
+
+#### Projektmanagement
+* Angebot steht, dass aus jeder Kleingruppe eine Person sich dem Projektmanagement Meeting anschließt
+
+#### NeroRL
+* Debugging an Training
+* Bugfixes
+* Am Anfang ist NeroRL nicht schlechter als MLAgents, am Ende wird es nicht mehr besser mit NeroRL => herausfinden warum
+
+#### Bone Heat Method
+* Keine Neuigkeiten über Matrix-Solver
+* Richtige Lösung, anstatt Übergangslösung mittels C++ eigen3 library ausprobieren
+
+#### Abschlussbericht
+* Generator schreiben den deskriptiven Implementationsteil über Knochen-Hierarchie
+</details>
