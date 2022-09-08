@@ -728,3 +728,41 @@ Feiertag, daher ausgefallen
 #### Abschlussbericht
 * Generator schreiben den deskriptiven Implementationsteil über Knochen-Hierarchie
 </details>
+
+
+
+## Treffen 08.09.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [ ] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+
+#### Creature Animator
+* - [ ] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [ ] Niklas
+* - [x] Nils
+#### World Generator
+* - [ ] Kay
+* - [ ] Tom
+
+### Besprechung von den letzten Themen
+#### Platzhalter-Überschrift
+* Ausgewürfelte Parameter - bereits geklärt
+* Creature Rotation - teilweise merkwürdig rotiert
+* Generalisierung - erster Ansatz: noch nicht erfolgreich
+* World Generation - Grundfläche von Dungeons generiert
+* Bone Heat Method muss noch optimiert werden
+
+## Neue Fragen 
+* Carsten - inwiefern Creatures komisch rotiert?
+* Orga tools aussortieren
+* Bone Heat - Cross platform
+</details>
