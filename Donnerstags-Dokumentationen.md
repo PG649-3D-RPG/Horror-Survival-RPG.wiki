@@ -766,3 +766,38 @@ Feiertag, daher ausgefallen
 * Orga tools aussortieren
 * Bone Heat - Cross platform
 </details>
+
+
+## Treffen 22.09.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+* - [ ] Tom
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+
+### Besprechung von letzten Themen
+* Zwischenabgabe: Themenvergabe (Überschneidungen vermeiden)
+* Creatures mit gleicher Rotation spawnen
+    * Vermutlich Problem auf CA-Seite
+* World Generation
+    * Dungeons: WIP
+    * Terrain Generation: geht gut voran
+* NeroRL
+    * WIP
+* BoneHeat
+    * Funktioniert noch nicht, entweder Löcher im Mesh oder degenerierte triangles als Grund?
+</details>
