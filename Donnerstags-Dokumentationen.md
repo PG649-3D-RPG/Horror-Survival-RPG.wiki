@@ -801,3 +801,44 @@ Feiertag, daher ausgefallen
 * BoneHeat
     * Funktioniert noch nicht, entweder Löcher im Mesh oder degenerierte triangles als Grund?
 </details>
+
+## Treffen 06.10.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [ ] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+### Organisatorisches
+* Umfrage für Jour-Fixe Termine nächste Woche
+* Abgabe des Zwischenberichts
+
+### Besprechung von letzten Themen
+* Creature Generation und Training
+    * Penetration zwischen Hüfte und zweitem Bein-Knochen
+    * Vierbeiner explodieren beim ersten spawnen
+* World Generation
+    * Kein Fortschritt
+* NeroRL
+    * Mehrere Environments in einem build
+    * Trainiert erstmals schneller als ML-Agents
+* Bone Heat Method
+    * Optimierung des Codes steht noch aus
+        * Vielleicht via OpenMP
+    * Delauney-Triangulierung benötigt
+        * In C# implementieren oder via PMP
+    * Löcher in Meshes werden jetzt unterstützt
+</details>
