@@ -902,3 +902,42 @@ Feiertag, daher ausgefallen
 #### 3.5 Vierbeiner
 *  Vierbeiner sind auf dem selben Stand wie die Zeibeiner 
 </details>
+
+
+
+## Treffen 28.10.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+#### World Generator
+* - [x] Kay
+* - [x] Tom
+
+## Tagesordnung durchgegangen:
+
+### Organisatorisches
+* Spiel-Idee & -Design besprochen und festgehalten (s. Tagesordnung)
+    * Organisation des Zusammenmergens besprochen (Markus setzt die Struktur/Grundgerüst für das Zusammenmergen zusammen)
+
+
+### Aktuelle Themen
+* World-Generator: Ansatz neu aufgesetzt -> nun räumliches Design
+* Creature-Animator: Großer Durchbruch: durch manuelles erzeugen der Creature und das fixen der Masse/Weights ist die Kreatur nun in der Lage richtig!!! zu laufen
+* Bone-Heat-Method: Großer Durchbruch: Matrix Solver funktioniert und Remeshing & Decimation nun anwendbar
+    * einziges Problem was bleibt ist, dass scheinbar einzelne Vertices noch nicht richtig gerigged werden
+    * "Visibility Check Problem"
+</details>
