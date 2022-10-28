@@ -842,3 +842,63 @@ Feiertag, daher ausgefallen
         * In C# implementieren oder via PMP
     * Löcher in Meshes werden jetzt unterstützt
 </details>
+
+## Treffen 21.10.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [X] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+* - [x] Tom
+#### Creature Animator
+* - [ ] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+### Geplante Timestamps
+* aktuelle Probleme bis Anfang Dezember beheben
+* Anfang Dezember das mergen der Komponenten beginnen (2 Personen)
+    * Evtl sollte es Anfang Dezember schon fertig sein
+* Anfang Januar mit Design beginnen 
+* Spätestens 3. Februar mit Abschlussbericht beginnen
+* 3 März Abgabe, um Feedback zu erhalten
+* 31 März Endgültige Abgabe mit integriertem Feedback
+ 
+### Aktuelle Themen
+#### 3.1 Human Creature & Animation (Experimente)
+* Carsten und Jona haben versucht Stabilität zu verbessern
+    * Anzahl Knochen in Torso und Beinen einstellbar
+    * Joint Limits einstellbar
+* Creaturen verdrehen sich und fliegen auseinander
+    * Probleme konnten nicht reproduziert werden
+    * Kann CA genaue Beispiele geben?
+    * Kann durch komische Gewichte passieren (z.B. Kopf sehr schwer) oder wenn Knochen ineinander erzeugt werden
+
+#### 3.2 World Generation
+* Generierte Terrains können jetzt in ein Layout gelegt werden
+* Als nächstest: Zufälligere Formen, bis jetzt nur Quadrate mit der selben Seitenlänge
+* Hindernisse und Berge sind im Moment noch kaputt
+* Probleme:
+    * Noch keine effiziente/gute Methode zur Generierung der Meshes gefunden
+#### 3.3 NeroRL
+* Mehrere kleine Updates
+* Experimente über Verhältniss von Worker/Agent pro Build
+    * Am besten erscheinen 8 Worker mit 16 Agenten pro Build zu funktionieren
+* Nächste Schritte:
+    * Evtl mit generierten Kreaturen trainieren um einen Kontrast zum Walker zu bekommen
+    * Kontakt dafür wäre Jan
+
+#### 3.4 Bone Heat Method
+* Triangulierung kann mit Unterstützung der Bibliothek durchgeführt werden
+    * Triangulierungs Algorithmus musste neu geschrieben werden
+
+#### 3.5 Vierbeiner
+*  Vierbeiner sind auf dem selben Stand wie die Zeibeiner 
+</details>
