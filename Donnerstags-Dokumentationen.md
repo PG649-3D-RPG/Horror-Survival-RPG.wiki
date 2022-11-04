@@ -941,3 +941,47 @@ Feiertag, daher ausgefallen
     * einziges Problem was bleibt ist, dass scheinbar einzelne Vertices noch nicht richtig gerigged werden
     * "Visibility Check Problem"
 </details>
+
+
+ ## Treffen 04.11.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+#### World Generator
+* - [x] Kay
+* - [x] Tom
+
+## Tagesordnung durchgegangen:
+
+### Organisatorisches
+* Zusammenmergen: Im Laufe der nächsten Woche, Markus meldet sich bei den Kleingruppen
+
+### Aktuelle Themen
+* Creature Generator:
+    * Korrigierte Creatures verhalten sich korrekter
+    * Die Hüfte ist problematisch: Die Beine stoßen mit der Hüfte zusammen
+        * Möglicher Fix: Arme und Beine soweit auseinanderziehen, bis keine Kollisionen mehr entstehen
+* World-Generator:
+    *     Korridore implementiert, arbeiten an distortion von Perlin Noise, damit das Terrain natürlicher wird 
+    *     NavMeshes noch nicht implementiert, als Nächstes implementieren
+    *     Flache Spawn Areas implementieren, Größe an die Größe der Kreaturen anpassen
+* Creature-Animator:
+    * Am Export gearbeitet,  Walker läuft, mit Nero trainiert
+* Bone-Heat-Method:
+    * Einzelne Vertices funktionieren nicht, liegt am Visisibility Check
+    * Zwei Optionen: besserer Algorithmus für das Distance field oder visibility check in der Funktion der Metaballs machen (letztere Option besser, funktioniert aber nur mit Metaballs) 
+</details>
