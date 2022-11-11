@@ -985,3 +985,56 @@ Feiertag, daher ausgefallen
     * Einzelne Vertices funktionieren nicht, liegt am Visisibility Check
     * Zwei Optionen: besserer Algorithmus für das Distance field oder visibility check in der Funktion der Metaballs machen (letztere Option besser, funktioniert aber nur mit Metaballs) 
 </details>
+
+
+## Treffen 11.11.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+#### World Generator
+* - [x] Kay
+* - [x] Tom
+
+
+### Organisatorisches
+#### Stand Zusammenmergens:
+* First Person Controller
+* Creature Generator ist integriert
+* ~50% der Scripts der Creatures sind hinzugefügt
+* Terrain Generator fehlt 
+* Probleme beim Verschieben vom Generieren der Kreaturen in einen Hintergrundprozesses
+
+#### Animator Fixes
+* Blockiert die Arbeit von den Animators -> wichtig!
+* Fix für die Kollision von Beinen und Hüfte bei den Vierbeinern
+
+### Besprechung von den letzten Themen
+#### Human Creature & Animation (Experimenting)
+* Generalisierung gescheitert und erstmal pausiert
+* Implementierung eines Agentes der NavMesh verwendet
+
+#### World Generation
+* Terrain wird nun mit NavMeshes generiert
+
+#### Nero RL
+* Wiki Seite für Nero RL erstellt
+* Training funktioniert immer noch nicht so gut wie bei ML-Agents
+
+#### Bone Heat Method
+* Funktioniert bei ~50% der Vertices immer noch nicht
+* Neue Methode funktioniert aber bei Armen und Beinen
+</details>
