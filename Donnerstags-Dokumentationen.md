@@ -1038,3 +1038,61 @@ Feiertag, daher ausgefallen
 * Funktioniert bei ~50% der Vertices immer noch nicht
 * Neue Methode funktioniert aber bei Armen und Beinen
 </details>
+
+
+## Treffen 18.11.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+#### World Generator
+* - [x] Kay
+* - [x] Tom
+
+
+### Organisatorisches
+
+#### Mail an GameDev-AG 
+* Versendet, noch keine Antwort
+
+#### Treffen World Generation + Animators
+* Termin steht aus
+
+
+### Besprechung von den letzten Themen
+#### Human Creature & Animation (Experimenting)
+* Collision Probleme scheinen noch nicht behoben zu sein
+* Zweibeiner:
+    * Aufrecht gehen ist zwar manchmal möglich, wird aber nicht vom Agent bevorzugt
+    * Resilient Zweibeiner möchte nicht aufrecht laufen, ist aber 100% resilient -> Reward-Funktion verbessern
+
+#### World Generation
+* Laufzeit-Optimisierung -> Teure Operationen werden auf die Grafikkarte ausgelagert
+
+#### Nero RL
+* ONNX funktioniert doch -> Physikengine war falsch eingestellt
+* Bestandsaufnahme gemacht + Planung für die nächste Wochen
+
+#### Bone Heat Method
+* Funktioniert für einige generierte Creatures
+    * Noch Probleme mit Creatures mit besonders großen oder kleinen Körperteilen
+
+#### Horror-Survival-RPG
+* Interface für Creatures
+    * z.B. mit GetNextWayPoint(), GetWalkingSpeed(), TakeDamage()...
+* Basis-Implementation des Interfaces (BasicCreatureController)
+    * Creature kann ein kontrollierbares Spieler-Objekt verfolgen 
+</details>
