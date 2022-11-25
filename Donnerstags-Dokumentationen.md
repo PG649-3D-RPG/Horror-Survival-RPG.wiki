@@ -1096,3 +1096,63 @@ Feiertag, daher ausgefallen
 * Basis-Implementation des Interfaces (BasicCreatureController)
     * Creature kann ein kontrollierbares Spieler-Objekt verfolgen 
 </details>
+
+
+## Treffen 25.11.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [ ] Markus
+* - [x] Thomas
+
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+#### World Generator
+* - [x] Kay
+* - [x] Tom
+
+
+### Organisatorisches
+#### Mail an GameDev-Ag
+* Markus ist nicht da, deswegen keine Info -> nächste Woche
+
+
+### Besprechung von den letzten Themen
+#### Human Creature & Animation (Experimenting)
+* Liste von Problemen (Generator)
+    * Clamping -> fast fertig
+    * Sinnvollere Parameter
+    * Collider anpassen (Torso), weniger Zylinderform
+* Paper gefunden (Animator)
+    * Grundlagenpaper löst viele Probleme
+    * Aufsteh-Paper
+* Weiteres Training mit Kopfhöhe
+    * Creature bewegt sich robbenartig
+
+#### World Generation
+* World Generation in Spiel integriert
+* Laufen in der generierten Welt funktioniert
+* Planung: ggf. Obstacles in der Spielfläche spawnen
+* Spawnpunkte für Player und Creatures existieren
+
+#### Nero RL
+* Enjoy (Visualisierung der Ergebnisse) & Evaluation an alle Änderungen angepasst
+* Weitere Tests, aber bisher keine deutliche Verbesserung des Trainings; aktuelle Creatures laufen aber problemlos und liegen nur minimal unter ml-agents
+
+#### Bone Heat Method
+* Sehr genaue Anpassung notwendig, damit es irgendwie funktioniert
+* Zweibeiner funktioniert 
+* Nächste Schritte: Performance Optimierung
+
+#### Horror-Survival-RPG
+* Idee: Creatures von den Bergen runterschmeißen
+</details>
