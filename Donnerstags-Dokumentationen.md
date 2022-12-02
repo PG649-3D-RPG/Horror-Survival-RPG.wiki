@@ -1156,3 +1156,61 @@ Feiertag, daher ausgefallen
 #### Horror-Survival-RPG
 * Idee: Creatures von den Bergen runterschmeißen
 </details>
+
+
+## Treffen 02.12.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [ ] Markus
+* - [x] Thomas
+
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+#### World Generator
+* - [x] Kay
+* - [x] Tom
+
+
+### Organisatorisches
+#### Mail an GameDev-Ag
+* Soll sich nochmal über Telegram melden
+
+
+### Besprechung von den letzten Themen
+#### Merge
+* Creatures spawnen noch in der Luft
+
+#### Animator - World Generator
+* Terrain lässt sich im Training verwenden
+
+#### Human Creature & Animation (Experimenting)
+* Trainingsfunktion verändert (komplexer)
+    * Ideen aus Getting up paper
+    * Kopfhöhe mit einbezogen
+    * Fällt immer noch hin
+* Collider in Hüfte, Torso, Schultern angepasst
+    * Zweibeiner funktionieren, Vierbeiner noch ein paar Probleme
+
+#### World Generation
+* Bäume + Pflanzen mit L-System
+* Unity Tools?
+
+#### Nero RL
+* Vorläufig fertig
+* Letzter Test mit Code Optimierung
+* Ab jetzt gemeinsam mit anderen Animatorn arbeiten
+
+#### Bone Heat Method
+* Funktioniert, ist im dev branch
+* Animator können ausprobieren wie es mit Animationen aussieht
+</details>
