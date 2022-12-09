@@ -1214,3 +1214,69 @@ Feiertag, daher ausgefallen
 * Funktioniert, ist im dev branch
 * Animator können ausprobieren wie es mit Animationen aussieht
 </details>
+
+## Treffen 09.12.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit
+
+#### Creature Generator
+
+- [x] Jona
+- [x] Leonard
+- [x] Markus
+- [x] Thomas
+
+#### Creature Animator
+
+- [x] Carsten
+- [x] Jan
+- [x] Jannik
+- [x] Niklas
+- [x] Nils
+
+#### World Generator
+
+- [x] Kay
+- [x] Tom
+
+### Organisatorisches
+
+#### Kalender
+
+- Urlaub im Kalender eintragen
+- 23.12 kein (Pflicht-)Meeting
+
+### Besprechung von den letzten Themen
+
+#### Aktueller Stand des Spiels
+
+- Packages sind merged
+- Creatures spawnen mit follow Mechanik
+- Generierte creatures fallen vom Himmel
+
+#### Creature generation update
+
+- Federkraft kann gesetzt werden -> ausprobieren
+- Winkel besser nicht limitieren, sondern vergrößern -> kann Kopf oben halten mit mehr Freiheiten
+
+#### Aktueller Stand der Creature Generator
+
+- Vierbeiner jetzt auch auf gleichem Stand mit box collidern
+- Width per Parameter einstellbar
+- Keine Kollisionen mehr beim Spawnen
+
+#### World Generation
+
+- Obstacle placement ist noch in Arbeit
+- CPU-basierte Terrain Transformationen laufen jetzt auch schnell
+
+#### Bone Heat Method
+
+- Neuer Matrixsolver: alle vertices werden richtig gesolved
+- Bessere Verteilung der Hitzeformel
+- Aktueller Stand des Zweibeiners in 2-3s vollständig generierbar
+- Adaptive remeshing könnte noch optimiert werden
+- Vierbeiner ist noch problematisch
+</details>
