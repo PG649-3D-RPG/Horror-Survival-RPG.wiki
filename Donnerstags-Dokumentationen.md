@@ -1280,3 +1280,61 @@ Feiertag, daher ausgefallen
 - Adaptive remeshing könnte noch optimiert werden
 - Vierbeiner ist noch problematisch
 </details>
+
+
+## Treffen 16.12.2022
+<details>
+<summary>Protokoll</summary>
+
+### Anwesenheit
+
+#### Creature Generator
+
+- [x] Jona
+- [x] Leonard
+- [x] Markus
+- [x] Thomas
+
+#### Creature Animator
+
+- [x] Carsten
+- [x] Jan
+- [x] Jannik
+- [x] Niklas
+- [x] Nils
+
+#### World Generator
+
+- [x] Kay
+- [x] Tom
+
+### Organisatorisches
+
+#### Kalender
+- 23.12 KEIN Meeting
+
+#### Spielidee
+- Spielidee weiter ausarbeiten
+- Anfang/Mitte Januar aktuelle Themen "fertig stellen" und Spiel finalisieren 
+
+### Besprechung von den letzten Themen
+
+#### Aktueller Stand des Spiels
+
+- Unity multiple Threads Problem: warten auf Antwort in Telegram
+- Generierte Creatures fallen vom Himmel
+
+#### Aktueller Stand der Creature Generator
+
+- Shock Absorption mit Sliding Joint implementiert
+- Quadruped Creatures auf richtige Größe skaliert
+
+#### World Generation
+
+- Einstellungsmöglichkeiten des Generators besprochen
+
+#### Bone Heat Method
+
+- Vierbeiner funktioniert noch nicht wirklich
+- Materials fixen
+</details>
