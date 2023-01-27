@@ -1404,3 +1404,86 @@ Feiertag, daher ausgefallen
 * Aufgaben verteilt
 * Siehe https://md.fachschaften.org/J19LR2g6Sk2XxuNCeQUnEA#
 </details>
+
+## Treffen 20.01.2023
+<details>
+<summary> Protokoll </summary>
+
+2: Organisatorisches 
+* Wir müssen Abschlusspräsi planen -> Keiner brauch die PG Note schnell
+ 
+3: Aktuelle Themen revue passieren lassen 
+3.1 Human-Creature & Animation (Experimenting) 
+* Metaball-Mesh funktioniert jetzt mit neuen Torsos und Collidern
+* 4-Beiner laufen jetzt cool und stehen auf
+* 2-Beiner springen
+
+3.2 World Generation 
+* (FPS teure) Bäume können generiert werden -> Meshfunktion verwenden?
+* Duchgängiges Terrain wird interessant
+
+3.3 Bone Heat Method 
+* Farbe macht noch Probleme -> Wir können den von Jona aus dem Internet geklauten Shade nutzen
+
+3.4 Spielidee: Horror-Survival 
+* Creature despawnen geht jetzt
+* Spieler kann nicht mehr auf Berge laufen
+* Spieler kann sterben
+</details>
+
+## Treffen 27.01.2023
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit
+
+#### Creature Generator
+- [x] Jona
+- [x] Leonard
+- [x] Markus
+- [x] Thomas
+
+#### Creature Animator
+- [x] Carsten
+- [x] Jan
+- [x] Jannik
+- [x] Niklas
+- [x] Nils
+
+#### World Generator
+- [x] Kay
+- [x] Tom
+
+### Organisatorisches
+
+* Abschlusspräsentation Do 10:15 (genauer Termin variable)
+* Vortragende: 1 Organisator, 1 Animatior und 1 Generator
+
+## Texturen
+* Tile basierte pbr Texturen -> sind free to use
+* Treffen darüber heute nach dem Meeting
+* Jeder Bone kann nun eine eigene Textur haben
+
+## Abgabe
+* Animator Gruppe verschiebt, bis auf eine kurze Einleitung, die Fachliche Vorgehen in die Technische Umsetzung, da keine wirklichen eigenen Konzepte entwickelt, sondern bekannte kombiniert wurden
+### Besprechung von den letzten Themen
+
+#### Creature Generation
+
+
+### Creature Animation
+* Keine weiteren Erkentnisse bezüglich Shock-Absorbtion
+* 2B aufstehen funktioniert, aber ist eher instabil
+    * Da Laufen und Aufstehen instabil ist eine kombination der beiden zu einer stabilen Kreatur unwahrscheinlich
+    * 2B werden vermutlich nicht in das Spiel integriert, sondern nur in den Bericht aufgenommen
+
+#### World Generation
+* Nav-Mesh verbessert -> keine "Inselbildung" mehr
+* Bäume sorgen jetzt nicht mehr für FPS Probleme
+* Bäume verwenden jetzt Metaballs 
+    * Es sieht teilweise so aus als wären Lücken im Mesh -> Evtl. falsche Auflösung eingestellt
+* Es wurden provisorische Texturen implementiert
+
+#### Color Generation
+* Jeder Bone hat zufällige Farbe, Oberfläche über eine Gewichtung der Bones und deren Farben
+</details>
