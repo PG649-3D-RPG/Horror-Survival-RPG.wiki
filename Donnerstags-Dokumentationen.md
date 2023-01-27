@@ -1409,6 +1409,25 @@ Feiertag, daher ausgefallen
 <details>
 <summary> Protokoll </summary>
 
+### Anwesenheit
+
+#### Creature Generator
+- [x] Jona
+- [x] Leonard
+- [x] Markus
+- [x] Thomas
+
+#### Creature Animator
+- [x] Carsten
+- [x] Jan
+- [x] Jannik
+- [x] Niklas
+- [x] Nils
+
+#### World Generator
+- [x] Kay
+- [x] Tom
+
 2: Organisatorisches 
 * Wir müssen Abschlusspräsi planen -> Keiner brauch die PG Note schnell
  
