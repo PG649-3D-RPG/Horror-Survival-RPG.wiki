@@ -1506,3 +1506,54 @@ Feiertag, daher ausgefallen
 #### Color Generation
 * Jeder Bone hat zufällige Farbe, Oberfläche über eine Gewichtung der Bones und deren Farben
 </details>
+
+
+
+## Treffen - 03.02.2023
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit
+
+#### Creature Generator
+- [x] Jona
+- [x] Leonard
+- [x] Markus
+- [x] Thomas
+
+#### Creature Animator
+- [x] Carsten
+- [x] Jan
+- [x] Jannik
+- [x] Niklas
+- [x] Nils
+
+#### World Generator
+- [x] Kay
+- [x] Tom
+
+
+### Organisatorisches
+* In der vorlesungsfreien Zeit Jour-Fixe alle 2 Wochen, unverbindlich
+* Anfang März Abschlussbericht zum Korrekturlesen abgeben; 1 Version fertig haben
+
+## Texturen
+* Tile basierte pbr Texturen -> sind free to use
+* Treffen darüber heute nach dem Meeting
+* Jeder Bone kann nun eine eigene Textur haben
+
+## Abgabe
+* Animator Gruppe verschiebt, bis auf eine kurze Einleitung, die Fachliche Vorgehen in die Technische Umsetzung, da keine wirklichen eigenen Konzepte entwickelt, sondern bekannte kombiniert wurden
+
+#### Creature Generation
+
+### Creature Animation
+* Keine Zuverlässigkeit beim Aufstehen gewährleistet
+    * Sobald Creature parallel zum Boden liegt, nicht mehr möglich aufzustehen
+
+#### World Generation
+* Bugs beheben
+
+#### Color Generation
+* Kleine Verbesserungen
+</details>
