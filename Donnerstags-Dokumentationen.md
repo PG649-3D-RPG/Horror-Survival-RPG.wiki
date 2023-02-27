@@ -1557,3 +1557,46 @@ Feiertag, daher ausgefallen
 #### Color Generation
 * Kleine Verbesserungen
 </details>
+
+
+## Treffen 17.02.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [ ] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+#### World Generator
+* - [x] Kay
+* - [x] Tom
+
+## Tagesordnung durchgegangen:
+
+### Organisatorisches
+* Abschlusspräsentation Ende März/April
+    * Zuteilung
+* Neue Abschlussberichtvorlage
+    * Neue Schriftart
+    * Probleme Kapitel
+
+### Aktuelle Themen
+* Creature-Animator:
+    * finales Training läuft
+* World-Generator:
+    * Placement bug fixen, sonst fertig
+* Creature-Generator:
+    * Random grüne Farben für die Creatures
+* Spiel
+    * Spawn Manager sucht Punkte in der Nähe des Spielers aus, Creatures despawnen, wenn der Spieler zu weit weg ist
+</details>
